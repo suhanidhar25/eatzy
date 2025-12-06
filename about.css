@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #fafafa;
+}
+
+.navbar {
+    background: #111;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #ffcc00;
+}
+
+.about {
+    text-align: center;
+    padding: 50px;
+    color: #ffcc00;
+}
+.par {
+    text-align: center;
+    padding: 6px;
+    color:#111;
+}
+
+.about h1 {
+    font-size: 32px;
+}
